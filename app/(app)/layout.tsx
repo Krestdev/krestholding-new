@@ -1,5 +1,11 @@
 import type { Metadata } from "next";
-import { Geist_Mono, Plus_Jakarta_Sans, Abel, DM_Mono, Inter } from "next/font/google";
+import {
+  Geist_Mono,
+  Plus_Jakarta_Sans,
+  Abel,
+  DM_Mono,
+  Inter,
+} from "next/font/google";
 import "./globals.css";
 import { cn } from "@/lib/utils";
 import QueryProvider from "@/providers/queryProvider";
@@ -22,13 +28,27 @@ const THEME_INIT_SCRIPT = `
 })();
 `;
 
-// Plus Jakarta Sans stands in for the Figma design's "Neue Montreal" / "PP Neue Montreal",
+// Plus test Jakarta Sans stands in for the Figma design's "Neue Montreal" / "PP Neue Montreal",
 // a paid Pangram Pangram font not available via next/font/google. Swap in real font files
 // (next/font/local) later for exact typographic fidelity.
-const displaySans = Plus_Jakarta_Sans({ variable: "--font-sans", subsets: ["latin"] });
-const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
-const abel = Abel({ variable: "--font-abel", weight: "400", subsets: ["latin"] });
-const dmMono = DM_Mono({ variable: "--font-dm-mono", weight: ["400", "500"], subsets: ["latin"] });
+const displaySans = Plus_Jakarta_Sans({
+  variable: "--font-sans",
+  subsets: ["latin"],
+});
+const geistMono = Geist_Mono({
+  variable: "--font-geist-mono",
+  subsets: ["latin"],
+});
+const abel = Abel({
+  variable: "--font-abel",
+  weight: "400",
+  subsets: ["latin"],
+});
+const dmMono = DM_Mono({
+  variable: "--font-dm-mono",
+  weight: ["400", "500"],
+  subsets: ["latin"],
+});
 const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
 
 export const metadata: Metadata = {
